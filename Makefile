@@ -2,7 +2,7 @@ CXX = g++
 CXXFLAGS = -Wall -g -std=c++20 -pthread 
 
 TARGET = main
-# ✅暂时拿掉collect_mem.cpp！等写完再加回来
+
 SRCS = main.cpp \
        collect_cpu_thread.cpp \
        cpu_calc_thread.cpp \

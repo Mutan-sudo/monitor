@@ -3,7 +3,7 @@
 #include<iomanip>
 #include<iostream>
 #include<thread>
-//std::atomic<bool>running{true};
+
 void collect_cpu_thread(){
     while (!g_stop)
     {
