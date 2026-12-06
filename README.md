@@ -31,8 +31,6 @@ make
 # 1. 输入 q / 回车 正常退出
 # 2. Ctrl + C 发送 SIGINT 信号退出
 
-<img alt="运行演示" src="assets/run_demo.png">
-<br>
-<img alt="Helgrind 校验结果" src="assets/helgrind.png">
-<br>
-<img alt="Memcheck 内存检测结果" src="assets/memcheck.png">
+![运行演示](assets/run_demo.png)
+![Helpgrind 校验结果](assets/helpgrind.png)
+![Memcheck 内存检测结果](assets/memcheck.png)
